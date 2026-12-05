@@ -1,0 +1,13 @@
+🐳 Week 2 at @SkillMe: UptimeWatch now runs in Docker
+
+✅ Dockerized the checker
+✅ Configuration through environment variables
+✅ Results history saved on a mounted volume
+✅ Handles a missing or corrupt history file
+✅ sites.txt can be mounted without rebuilding the image
+
+Key learning: containers are disposable, so data that matters belongs in a volume.
+
+🔗 GitHub: [repo link]
+
+#Docker #DevOps #Python #Internship #SkillMe
